@@ -45,7 +45,7 @@ The faults fired 20 times during the whole run, which also had 4 orders from the
 
 ![Control panel with service health, order buttons and a log of four confirmed orders](docs/images/control-panel.jpg)
 
-There are also 9 automatic tests, which run on every push to `main`.
+There are also 9 automatic tests: run `npm test` inside `services/order-service` or `services/inventory-service`.
 
 ## Run it
 
